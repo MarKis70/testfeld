@@ -1,0 +1,26 @@
+{
+  // Prüfkriterien für Testfeld. Änderungen gelten nach dem Neuladen der Seite, ein Neubau ist nicht nötig.
+  // Dezimalzahlen mit Punkt schreiben, z. B. 12.5. Toleranzen in Millimetern.
+  // toleranzHoeheMm: null schaltet die Höhenprüfung ab.
+
+  // Freie Bezeichnung, erscheint im Protokoll. Bei jeder Änderung anpassen.
+  "stand": "2026-12-30 (Vorgabe nach INZEP: 2 cm Lage und Höhe)",
+
+  "tachymeter": {
+    "toleranzLageMm": 20,
+    "toleranzHoeheMm": 20,
+    "mindestanzahlPunkte": 3,
+    "mindestanzahlStandpunkte": 1,
+    "mindestanzahlMessungenJePunkt": 1,
+    "mindestabstandMinuten": 0
+  },
+
+  "gnss": {
+    "toleranzLageMm": 20,
+    "toleranzHoeheMm": 20,
+    "mindestanzahlPunkte": 3,
+    "mindestanzahlStandpunkte": 1, // wird bei GNSS nicht ausgewertet
+    "mindestanzahlMessungenJePunkt": 1,
+    "mindestabstandMinuten": 0
+  }
+}

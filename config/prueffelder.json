@@ -1,0 +1,17 @@
+[
+  // Je Prüffeld ein Eintrag; die Sollpunkte stehen in der CSV-Datei im Ordner "prueffelder".
+  {
+    "id": "muster",
+    "name": "Mustertestfeld (fiktiv)",
+    "utmZone": 33,
+    "punktdatei": "mustertestfeld.csv",
+    "hinweis": "Erfundene Koordinaten, nicht für echte Prüfungen."
+  },
+  {
+    "id": "demo",
+    "name": "Demo-Prüffeld (fiktiv)",
+    "utmZone": 33,
+    "punktdatei": "demo.csv",
+    "hinweis": "Erfundene Koordinaten zum Ausprobieren, nicht für echte Prüfungen."
+  }
+]
